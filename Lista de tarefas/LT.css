@@ -1,0 +1,110 @@
+section{
+    text-align: center;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 10px;
+    background: #e8f1fd;
+    height: 90%;
+    width: 90%;
+    padding: 20px;
+    transform: translateX(0);
+   
+}
+#caixatexto{
+    background: white;
+    width: 540px;
+    height: 200px;
+    overflow-y: auto;
+    margin: auto;
+    text-align: left;
+    
+}
+.linha-tarefa button{
+    width: 60px;
+    height: 20px;
+    background: red;
+    text-align: right;
+    border-radius: 10px;
+    background-color: rgba(255, 0, 0, 0.4);
+    margin-left: auto;
+    color: black;
+    text-align: center;
+
+}
+#titulo{
+    font: 35px arial;
+    text-align: center;
+}
+#texto{
+    field-sizing: content;
+    size: 100vh;
+    width: 500px;
+    height: 40px;
+    text-align: center;
+    font-size: 20px;
+    
+}
+#seta{
+    width: 40px;
+    height: 30px;
+    background: white;
+    
+}
+input[type='checkbox']{
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid black;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+input[type='checkbox']:checked::after{
+    content: '✓';
+    color: black;
+    font-size: 14px;
+}
+.linha-tarefa {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+#fechar{
+    text-align: left;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+}
+h1{
+    text-align: center;
+}
+#menu{
+    height: 100vh;
+    width: 300px;
+    position: fixed;
+    transform: translateX(-300px);
+    left: 0;
+    top: 0;
+
+    
+}
+
+#abrir{
+    position: fixed;
+    top: 10px;
+    left: 10px;
+}
+li{
+    font-size: 25px;
+}
+/* Janelas do menu */
+
+#lixeira{
+    display: none;
+    text-align:center;
+}
+#concluidas{
+    display: none;
+    text-align: center;
+}
